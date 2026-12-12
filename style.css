@@ -533,7 +533,7 @@ footer {
             rgba(64, 4, 4, 0.699),
             rgba(128, 6, 6, 0.758)
         ),
-        url("images/firstbg-bouquet.jpg");
+        url("firstbg-bouquet.jpg");
 
     background-size: cover;
     background-position: center;
@@ -548,7 +548,7 @@ footer {
             rgba(71, 44, 5, 0.74),
             rgba(124, 87, 30, 0.788)
         ),
-        url("images/secondbg-bouquet.jpg");
+        url("secondbg-bouquet.jpg");
 
     background-size: cover;
     background-position: center;
