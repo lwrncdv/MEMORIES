@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DEDICATED TO HER.</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <div class="logo">OWEN</div>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#memories">Memories</a>
+            <a href="#letter">Letter</a>
+        </div>
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero home-section">
+
+        <p class="subtitle">A COLLECTION OF LITTLE MOMENTS</p>
+
+        <h1>Some Memories<br>of <i>Us.</i></h1>
+
+        <p class="hero-description">
+            I cherish every moment we've shared, and I wanted to create a little space to keep those memories alive.
+        </p>
+
+        <a href="#memories" class="main-button">
+            Explore Our Memories ↓
+        </a>
+
+        <div class="hero-flowers"></div>
+
+    </section>
+
+
+    <!-- MEMORIES SECTION -->
+    <section id="memories" class="memories">
+
+        <p class="subtitle">OUR LITTLE COLLECTION</p>
+
+        <h2>Two Flowers, Two Memories.</h2>
+
+        <p class="section-description">
+            Each flower reminds me of a moment
+            I never want to forget.
+        </p>
+
+
+        <!-- FIRST DATE -->
+        <div class="memory-card first-memory">
+            <img
+             src="images/first-bouquet.jpg"
+             class="flower-sticker first-sticker"
+             alt="The red rose bouquet from our first date">
+
+            <div class="photo-placeholder">
+                <img src="images/first-date.jpg" alt="Our first date">
+            </div>
+
+            <div class="memory-info">
+
+                <p class="memory-number">01 — THE FIRST FLOWER</p>
+
+                <h3 class="first-flower-name">ROSES</h3>
+
+                <p class="memory-date">05/29/2026</p>
+
+                <p class="memory-description">
+                    The first flower I gave you and
+                    the first date we had.
+                </p>
+
+                <button onclick="toggleMemory('memory1')">
+                     READ THIS MEMORY
+                </button>
+
+                <div id="memory1" class="hidden-message">
+                    <p>
+                        You're just so beautiful, look at your smile in this photo :D I can almost never think about anything else ehe,
+                        and I really appreciate that you made me feel comfortable around you, and we even get to live in the same roof just for a day,
+                        and of course the super cute meow meows :>
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECOND DATE -->
+        <div class="memory-card reverse second-memory">
+            <img
+             src="images/second-bouquet.jpg"
+             class="flower-sticker second-sticker"
+             alt="The peach carnation bouquet from our second date">
+            <div class="photo-placeholder">
+                <img src="images/second-date.jpg" alt="Our second date">
+            </div>
+
+            <div class="memory-info">
+
+                <p class="memory-number">02 — THE SECOND FLOWER</p>
+
+                <h3 class="second-flower-name">CARNATIONS</h3>
+
+                <p class="memory-date">10/10/2026</p>
+
+                <p class="memory-description">
+                    Another flower, another day,
+                    another memory worth keeping.
+                </p>
+
+                <button onclick="toggleMemory('memory2')">
+                    READ THIS MEMORY
+                </button>
+
+                <div id="memory2" class="hidden-message">
+                    <p>
+                        I can never forget about how we shared a place like we owned it, really thank you to that ate :))
+                        and of course every smile and jokes we made hehe, this defenitely won't be the last.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOVE LETTER SECTION -->
+    <section id="letter" class="letter">
+
+        <p class="subtitle">A LITTLE SOMETHING FOR YOU</p>
+
+        <h2>To My Favorite Person,</h2>
+
+        <div class="letter-content">
+
+            <p>
+                We may not have a lot of time together, but every moment we do share is precious.
+            </p>
+
+            <p>
+                I want you to know that I cherish every memory we've made, and I look forward to making many more.
+            </p>
+
+            <p>
+                Let's build more memories together, and keep on growing together.
+            </p>
+
+            <p class="signature">
+                - Owen
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>MADE FOR CHERISH</p>
+        <p class="footer-small">In the making · Growing · Always ·  In all ways</p>
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>

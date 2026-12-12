@@ -1,0 +1,583 @@
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #faf7f0;
+    color: #4d5544;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 25px 10%;
+}
+
+.logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: #69775c;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #68705e;
+    font-size: 13px;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.subtitle {
+    color: #a17b75;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(55px, 8vw, 90px);
+    line-height: 1.1;
+    font-weight: normal;
+}
+
+.hero h1 i {
+    color: #9B0000;
+}
+
+.hero-description {
+    max-width: 420px;
+    line-height: 1.9;
+    font-size: 14px;
+    color: #818675;
+    margin: 25px 0;
+}
+
+.main-button {
+    text-decoration: none;
+    background-color: #78866b;
+    color: white;
+
+    padding: 14px 28px;
+    border-radius: 30px;
+
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.main-button:hover {
+    background-color: #59664e;
+    transform: translateY(-3px);
+}
+
+.hero-flowers {
+    margin-top: 60px;
+    font-size: 30px;
+    letter-spacing: 15px;
+}
+
+
+/* MEMORIES SECTION */
+
+.memories {
+    padding: 100px 10%;
+    text-align: center;
+}
+
+.memories h2,
+.letter h2 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 42px;
+    font-weight: normal;
+}
+
+.section-description {
+    color: #858a79;
+    font-size: 13px;
+    margin: 15px 0 70px;
+}
+
+
+/* MEMORY CARDS */
+
+.memory-card {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+
+    max-width: 950px;
+    margin: 0 auto 100px;
+
+    text-align: left;
+}
+
+.memory-card.reverse {
+    flex-direction: row-reverse;
+}
+
+
+/* PHOTO PLACEHOLDER */
+
+.photo-placeholder {
+    width: 50%;
+    height: 370px;
+
+    background-color: #eae4d8;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color: #9a8878;
+    text-align: center;
+}
+
+.photo-placeholder span {
+    font-size: 45px;
+}
+
+.photo-placeholder p {
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+
+/* MEMORY INFORMATION */
+
+.memory-info {
+    flex: 1;
+}
+
+.memory-number {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a17b75;
+}
+
+.memory-info h3 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 36px;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+.memory-date {
+    font-size: 12px;
+    color: #a17b75;
+    margin: 10px 0 20px;
+}
+
+.memory-description {
+    font-size: 13px;
+    line-height: 2;
+    color: #858a79;
+}
+
+
+/* BUTTONS */
+
+button {
+    background: transparent;
+    border: 1px solid #89917e;
+
+    color: #68705e;
+    padding: 12px 20px;
+
+    margin-top: 25px;
+    cursor: pointer;
+
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+
+    border-radius: 7px;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #78866b;
+    color: white;
+}
+
+
+/* HIDDEN MEMORY */
+
+.hidden-message {
+    display: none;
+
+    margin-top: 20px;
+    padding: 20px;
+
+    background-color: #f0ebe1;
+
+    font-size: 13px;
+    line-height: 2;
+    color: #727967;
+}
+
+.hidden-message.show {
+    display: block;
+}
+
+
+/* LETTER SECTION */
+
+.letter {
+    background-color: #eee9df;
+    padding: 100px 20px;
+
+    text-align: center;
+}
+
+.letter-content {
+    max-width: 550px;
+    margin: 35px auto 0;
+
+    font-family: 'Poppins', serif;
+    font-size: 19px;
+    line-height: 2;
+
+    color: #737766;
+}
+
+.letter-content p {
+    margin-bottom: 20px;
+}
+
+.signature {
+    color: #8f0d18;
+}
+
+
+/* FOOTER */
+
+footer {
+    padding: 35px;
+    text-align: center;
+    font-size: 13px;
+    color: #77816c;
+}
+
+.footer-small {
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .memories {
+        padding: 70px 7%;
+    }
+
+    .memory-card,
+    .memory-card.reverse {
+        flex-direction: column;
+        gap: 30px;
+        margin-bottom: 80px;
+    }
+
+    .photo-placeholder {
+        width: 100%;
+        height: 300px;
+    }
+
+    .memory-info {
+        width: 100%;
+    }
+
+    .memories h2,
+    .letter h2 {
+        font-size: 34px;
+    }
+
+}
+
+/* =================================
+   FIRST DATE - RED ROSES
+   Burgundy Romance
+================================= */
+
+.first-memory {
+    background-color: #211719;
+    padding: 40px;
+    border-radius: 12px;
+    color: #E9DDCC;
+}
+
+.first-memory .photo-placeholder {
+    background-color: #39272A;
+    color: #D8C5B9;
+}
+
+.first-memory .memory-info h3 {
+    color: linear-gradient(
+            rgba(188, 24, 24, 0.708),
+            rgba(76, 3, 3, 0.636)
+        ),
+}
+
+.first-memory .memory-number {
+    color: #dd3131;
+}
+
+.first-memory .memory-date {
+    color: #dd3131;
+}
+
+.first-memory .memory-description {
+    color: #d6aeae;
+}
+
+.first-memory button {
+    border-color: #d6aeae;
+    color: #d6aeae;
+    border-radius: 8px;
+}
+
+.first-memory button:hover {
+    background-color: #d6aeae;
+    color: #d42f2f;
+}
+
+.first-memory .hidden-message {
+    background-color: #421e1e95;
+    color: #E9DDCC;
+    border-radius: 5px;
+}
+
+
+/* =================================
+   SECOND DATE - PEACH CARNATIONS
+   Warm Memories
+================================= */
+
+.second-memory {
+    background-color: #E9D9C5;
+    padding: 40px;
+    border-radius: 12px;
+    color: #ee905d;
+}
+
+.second-memory .photo-placeholder {
+    background-color: #D9B99F;
+    color: #785644;
+}
+
+.second-memory .memory-info h3 {
+    color: #ffbb96;
+}
+
+.second-memory .memory-number {
+    color: #ff7b34;
+}
+
+.second-memory .memory-date {
+    color: #ff7b34;
+}
+
+.second-memory .memory-description {
+    color: #ffeadf;
+}
+
+.second-memory button {
+    border-color: #ffeadf;
+    color: #ffeadf;
+    border-radius: 8px;
+}
+
+.second-memory button:hover {
+    background-color: #ffeadf;
+    color: #806B5A;
+}
+
+.second-memory .hidden-message {
+    background-color: #684c2a95;
+    color: #ffe6d8;
+    border-radius: 5px;
+}
+
+
+/* MOBILE ADJUSTMENT */
+
+@media (max-width: 700px) {
+    .first-memory,
+    .second-memory {
+        padding: 25px;
+    }
+}
+
+/* FLOWER PHOTO STICKERS */
+
+.memory-card {
+    position: relative;
+    overflow: visible;
+}
+
+.flower-sticker {
+    position: absolute;
+
+    width: 150px;
+    height: 160px;
+
+    object-fit: cover;
+
+    border: 3px solid #F5EBDD;
+    border-radius: 5px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+
+    z-index: 5;
+
+    transition: transform 0.3s ease;
+}
+
+/* FIRST BOUQUET */
+
+.first-sticker {
+    bottom: -45px;
+    left: -40px;
+    top: auto;
+    right: auto;
+    transform: rotate(-8deg);
+}
+
+/* SECOND BOUQUET */
+
+.second-sticker {
+    bottom: -45px;
+    right: -40px;
+    top: auto;
+    left: auto;
+    transform: rotate(8deg);
+}
+
+/* STICKER HOVER EFFECT */
+
+.first-sticker:hover {
+    transform: rotate(0deg) scale(1.08);
+}
+
+.second-sticker:hover {
+    transform: rotate(0deg) scale(1.08);
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .flower-sticker {
+        width: 115px;
+        height: 130px;
+    }
+
+    .first-sticker {
+        top: -45px;
+        right: -10px;
+    }
+
+    .second-sticker {
+        top: -45px;
+        left: -10px;
+    }
+
+}
+
+/* FIRST MEMORY BACKGROUND */
+
+.first-memory {
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(64, 4, 4, 0.699),
+            rgba(128, 6, 6, 0.758)
+        ),
+        url("images/firstbg-bouquet.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+/* SECOND MEMORY BACKGROUND */
+
+.second-memory {
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(71, 44, 5, 0.74),
+            rgba(124, 87, 30, 0.788)
+        ),
+        url("images/secondbg-bouquet.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.photo-placeholder {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.photo-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: inherit;
+}
+
+/* FIRST FLOWER - RED ROSES */
+.first-flower-name {
+    background: linear-gradient(180deg, #fa3556, #b61933, #8c0c0c);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* SECOND FLOWER - PEACH CARNATIONS */
+.second-flower-name {
+    background: linear-gradient(180deg, #ffbb96, #ffbb96, #9e5e3b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
